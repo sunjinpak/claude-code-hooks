@@ -1,10 +1,8 @@
-# claude-code-hooks
+# claude-chime
 
-Personal collection of [Claude Code](https://claude.com/claude-code) hooks for macOS.
+A tiny [Claude Code](https://claude.com/claude-code) Stop hook for macOS that plays a random sound from a folder every time Claude finishes a turn. Drop in your own clips — voice barks, chimes, music snippets, whatever — and let Claude announce itself.
 
-## `play_random_sound.sh`
-
-Plays a random `.m4a` / `.aac` file from `~/.claude/sounds/` whenever Claude Code finishes a turn (Stop hook). Silently no-ops if the folder is empty or missing.
+Silently no-ops if the sound folder is empty or missing, so it's safe to install before you've added any audio.
 
 ### Install
 
