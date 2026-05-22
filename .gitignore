@@ -1,0 +1,10 @@
+# Exclude audio files (users supply their own)
+*.m4a
+*.aac
+*.mp3
+*.wav
+*.aiff
+*.flac
+
+# macOS
+.DS_Store
